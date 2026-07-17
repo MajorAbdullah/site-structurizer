@@ -1,0 +1,5 @@
+{
+  "name": "Site Structurizer",
+  "description": "An application that uses AI to analyze any website's HTML structure, providing a detailed breakdown of its layout, semantic elements, and meta information for any page on the site.",
+  "requestFramePermissions": []
+}
